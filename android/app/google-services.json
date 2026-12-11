@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811909354064",
+    "project_id": "tp-mobile-hilmy-2026",
+    "storage_bucket": "tp-mobile-hilmy-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811909354064:android:59c046e50175067caff755",
+        "android_client_info": {
+          "package_name": "com.example.tp_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk4F2OCsZILlmQ3-OTZWksdhDUD5V5Ofc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
